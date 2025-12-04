@@ -1,3 +1,3 @@
 - Screws M2 (ordered)
- -Screws M3 (ordered)
+- Screws M3 (ordered)
 - MGN9H - 200  (ordered)
