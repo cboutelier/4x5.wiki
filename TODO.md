@@ -1,6 +1,6 @@
 # Base
-- Second support for ball bearing
-- Reduce insert diameter for ball bearing cover to 2mm
+- holes for bearing mount
+- holes for arms
 - Inserts for arm nuts
 - Chamfers
 - Reduce length to 190mm?
