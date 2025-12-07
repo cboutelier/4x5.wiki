@@ -1,3 +1,7 @@
+# Assembly
+- Create the assembly file
+- Insert base
+- Insert sliders
 # Base
 - holes for bearing mount
 - holes for arms
