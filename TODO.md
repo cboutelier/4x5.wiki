@@ -1,5 +1,6 @@
-* # Assembly
+# Assembly
 - Insert slider
+- submit file to git
 # Base
 - holes for arms
 - Chamfers
@@ -7,3 +8,4 @@
 - Print
 - Test print nut pocket
 - Test print axle support 
+- submit file to git
